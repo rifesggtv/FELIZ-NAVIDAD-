@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061430">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Un pedacito de cielo para Esthefanny. Feliz Navidad, mi amor.">
+  <title>Mi pedacito de luna · Para Esthefanny</title>
+  <link rel="icon" href="./arte/luna.webp">
+  <link rel="preload" href="./arte/invierno.webp" as="image">
+  <link rel="stylesheet" href="./cielo.css">
+  <script defer src="./mensajes.js"></script>
+  <script defer src="./cielo.js"></script>
+</head>
+<body>
+  <main id="cielo">
+    <div class="paisaje" aria-hidden="true"></div>
+    <div id="luceros" aria-hidden="true"></div>
+    <svg id="trazos" width="100%" height="100%" aria-hidden="true"></svg>
+    <header>
+      <p class="nombre"><span>Para Esthefanny</span></p>
+      <h1><img width="1500" height="268" src="./arte/titulo.webp" alt="Mi pedacito de luna"></h1>
+      <p id="pista">Toca una estrella para leer su mensaje</p>
+    </header>
+
+    <a id="luna" href="https://youtu.be/hQ3ojtLWHK8?si=qev7-T4G_mt2ic1E" target="_blank" rel="noopener noreferrer" aria-label="Ver Mi pedacito de luna en YouTube (se abre en otra pestaña)">
+      <img src="./arte/luna.webp" width="650" height="650" alt="">
+      <span class="ver-video">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5"/>
+          <path d="M10 8.4 16 12 10 15.6Z" stroke="none" fill="currentColor"/>
+        </svg>Ver en YouTube
+      </span>
+    </a>
+    <div id="estrellas" role="group" aria-label="Mensajes para Esthefanny"></div>
+    <noscript>Activa JavaScript para abrir las estrellas. Puedes tocar la luna para ver el video en YouTube.</noscript>
+  </main>
+
+  <dialog id="carta" aria-labelledby="numero" aria-describedby="frase">
+    <section class="contenido">
+      <button id="cerrar" type="button" aria-label="Cerrar y volver al cielo" autofocus>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+      </button>
+      <div id="lectura" aria-live="polite" aria-atomic="true">
+        <img src="./arte/estrella.webp" alt="" width="70" height="70">
+        <h2 id="numero"></h2>
+        <p id="frase" dir="auto"></p>
+        <svg class="corazon" aria-hidden="true" width="130" height="26" viewBox="0 0 130 26">
+          <path d="M1 13Q23 11 42 13m46 0q19-2 41 0" opacity=".6"/>
+          <path d="M66.5 22C32 -2 69 0 64.5 12 69 -4 92 1 64.5 23"/>
+        </svg>
+      </div>
+      <nav aria-label="Leer otras estrellas">
+        <button type="button" id="anterior">Anterior</button>
+        <button type="button" id="siguiente">Siguiente</button>
+      </nav>
+    </section>
+  </dialog>
+</body>
+</html>
